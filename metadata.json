@@ -1,0 +1,6 @@
+{
+  "name": "DeepIDS",
+  "description": "Web-based Network Intrusion Detection System using SMOTE-ENN class balancing and Bidirectional LSTM with Attention and Focal Loss.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
